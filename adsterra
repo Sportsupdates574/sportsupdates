@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Sports & Football Insights</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a365d;
+            text-decoration: none;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #1a365d 0%, #2a4365 100%);
+            color: white;
+            padding: 100px 0 80px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            color: #e2e8f0;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #38a169;
+            color: white;
+            padding: 15px 35px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 15px rgba(56, 161, 105, 0.3);
+        }
+
+        .btn:hover {
+            background-color: #2f855a;
+            transform: translateY(-2px);
+        }
+
+        .features {
+            padding: 80px 0;
+            background-color: white;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 50px;
+            color: #1a365d;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #f7fafc;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            text-align: center;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #2d3748;
+        }
+
+        .card p {
+            color: #4a5568;
+        }
+
+        .cta-section {
+            background-color: #edf2f7;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #1a365d;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #4a5568;
+        }
+
+        footer {
+            background-color: #1a365d;
+            color: #a0aec0;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            .hero p {
+                font-size: 16px;
+            }
+            .btn {
+                padding: 12px 25px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">SportsPulse</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Uncovering Football's Greatest Milestones</h1>
+            <p>Dive deep into detailed breakdowns, legendary career tracking, and modern tactical analyses that shape the beautiful game.</p>
+            <a href="https://www.effectivecpmnetwork.com/uyakivu89s?key=0d05950bc7d8d8c09b07c77c3dfa34e1" class="btn" target="_blank" rel="noopener noreferrer">Read the Full Article</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>What You'll Discover</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Historical Milestones</h3>
+                    <p>Track the breaking of elite records, tournament longevity, and all-time top scorer leaderboards.</p>
+                </div>
+                <div class="card">
+                    <h3>Tactical IQ Breakdown</h3>
+                    <p>See how world-class players adapt their positioning, precision, and intelligence as their careers mature.</p>
+                </div>
+                <div class="card">
+                    <h3>In-Depth Analysis</h3>
+                    <p>Get exclusive match evaluations and data-driven narratives that you won't find anywhere else.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready for the Full Story?</h2>
+            <p>Join thousands of readers tracking the latest shifts in international football history on Medium.</p>
+            <a href="https://www.effectivecpmnetwork.com/uyakivu89s?key=0d05950bc7d8d8c09b07c77c3dfa34e1" class="btn" target="_blank" rel="noopener noreferrer">Continue to Medium Blog</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 SportsPulse. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
